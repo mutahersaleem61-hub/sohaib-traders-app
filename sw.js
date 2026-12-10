@@ -6,7 +6,7 @@
   - Firestore data calls are never touched.
   Bump CACHE_VERSION whenever you upload a new index.html.
 */
-const CACHE_VERSION = 'sohaib-traders-v6';
+const CACHE_VERSION = 'sohaib-traders-v7';
 const CORE_ASSETS = ['./icon-maskable-192.png', './', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
